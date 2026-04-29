@@ -2,6 +2,9 @@
 
 A Windows WPF desktop app that scans a folder for Word files and merges them into a single Word document in a user-defined order.
 
+<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/06a34ffa-b7c2-4815-8989-bef28411a430" />
+
+
 ## Features
 
 - Choose any source folder.
